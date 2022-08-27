@@ -2,26 +2,28 @@
 
 ### Medic
 * Uppers can only proc every 60s
-* Inspire aced no longer lets you shout to revive, you can revive crew mates in 1.5s now
+* Inspire
+  * Basic: Shouting increases reload speed and movement by 30% for 6s
+  * Aced: You revive crew members 200% faster (you can no longer shout to revive)
 
 ### Controller
 * Forced friendship aced now give extra cable ties
 * Confident aced now gives damage absorption instead of a second joker
 * Partners in crime no longer gives as large a damage reduction
-* Hostage taker now heals 10 hp for basic and aced
-  * Hostage taker basic requires 3 dominated cops/tied civilians
-  * Hostage taker aced requires 1 hostage (can be a joker)
+* Hostage taker
+  * Basic: Heals 10hp every 5 seconds with at least 3 dominated cops/civilians
+  * Aced: You only need 1 joker
 
 ### Sharpshooter
-* Rifleman swapped with Lock n' Load
-  * Basic gives 25% swap speed instead of removing the scoped movement penalty and gives you the snap to zoom bonus
-  * Aced now allows you to hip-fire while sprinting
-* Aggressive reloadswitched with Kilmer
-  * Basic allows you to reload Snipers and ARs 25% faster
-  * Aced now gives a weaker version of aggressive reload aced
+* Rifleman swapped with lock n' load
+  * Basic: You get a 25% swap speed instead of removing the scoped movement penalty and gives you the snap to zoom bonus
+  * Aced: You now can hip-fire while sprinting
+* Aggressive reload switched with kilmer
+  * Basic: You can reload Snipers and ARs 25% faster
+  * Aced: You will reload 60% faster for 3 seconds after killing an enemy with a headshot
 * Graze replaced with Mind Blown
-  * Basic will deal 35% damage of a headshot to the nearest enemy
-  * Aced will deal 100% of the damage
+  * Basic: A headshot will deal 35% damage to the nearest enemy
+  * Aced: A headshot will now deal 100% of the damage to the nearest enemy
 
 # Enforcer
 
@@ -145,3 +147,30 @@ _**Dodging gives additional grace periods but dodge decks' base dodge is lower**
   * Basic: You gain a 4% critical hit chance for every 2 points of detection under 35 up to 40%
   * Aced: You gain a 6% critical hit chance for every 1 point of detection under 35 up to 60%
   * Note: Crits do NOT apply to grenade/rocket launchers
+
+# Fugitive
+
+### Gunslinger
+* Equilibrium now increases pistol swap speed by 25%
+* Trigger happy:
+  * Basic: Every hit gives a 15% damage boost for 3 seconds that stacks for 5 times
+  * Aced: The damage boost lasts for 6 seconds
+
+### Revenant
+* Nine lives replaced with tough guy
+  * Basic: You gain 50% extra bleedout health
+  * Aced: You can use your primary in bleedout
+* Swan song aced now gives 9 seconds but no longer gives infinite ammo
+
+### Brawler
+* Bloodthirst now only stacks up to 500%
+* Pumping iron you do 200% more damage against non-special enemies
+* Counterstrike
+  * Basic: You can now sprint while meleeing
+  * Aced: You can knock down a dozer with melee once every 10 seconds
+* Berserker
+  * Basic: You do 150% more melee and saw damage when your health is below 50%
+  * Aced: You will gain up to 25% more movement speed when your health is below 50%
+* Frenzy
+  * Basic: You only have 10% of your maximum health and take 15% less damage
+  * Aced: You now take 30% less damage
