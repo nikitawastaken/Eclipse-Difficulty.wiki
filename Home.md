@@ -2,17 +2,10 @@
 (wip)
 
 * [Streamlined Hesting Changes](https://github.com/segabl/pd2-streamlined-heisting)
-* An entirely revamped skillset
-* Entirely reworked perkdecks
-* New stats for weapons
-* Buffs to loud barrel extensions
+* [Reworked Skillsets](https://github.com/mrcreepysos/Eclipse-Difficulty/wiki/Skill-Changes)
+* [Reworked Perkdekcs](https://github.com/mrcreepysos/Eclipse-Difficulty/wiki/Perkdeck-Changes)
+* [Rebalanced Weapons](https://github.com/mrcreepysos/Eclipse-Difficulty/wiki/Weapons)
+* [Reworked Attachments](https://github.com/mrcreepysos/Eclipse-Difficulty/wiki/Attachments)
 * Only 100 skillpoints
-* LOTS of removed akimbos
-* Removed secondary flamethrower
-* Flamethrower buffs
 * Longer fade timers
 * Removed civilian trade penalties
-* Removed sniper lasers
-* Silent cloakers
-* Cops can dodge
-* Instant drill upgrades
