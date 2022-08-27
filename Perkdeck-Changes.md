@@ -8,7 +8,7 @@
 ### Armorer
 * `1/9, 3/9, 5/9` You now gain 5% armor instead of 10%
 * `7/9` Your 2s will now regenerate every 24 seconds instead of 15
-* 9/9 Removed the 5% armor bonus
+* `9/9` Removed the 5% armor bonus
 
 ### Rogue
 * `1/9` Your chance to dodge is increased by 5% instead of 15%
