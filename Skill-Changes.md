@@ -174,4 +174,4 @@ _**Dodging gives additional grace periods but dodge decks' base dodge is lower**
   * Aced: You will gain up to 25% more movement speed when your health is below 50%
 * Frenzy
   * Basic: You only have 10% of your maximum health and take 15% less damage
-  * Aced: You now take 30% less damage
+  * Aced: You now take 35% less damage
