@@ -1,4 +1,4 @@
-# Mastermind
+## Mastermind
 
 ### Medic
 * Uppers can only proc every 60s
@@ -25,7 +25,7 @@
   * Basic: A headshot will deal 35% damage to the nearest enemy
   * Aced: A headshot will now deal 100% of the damage to the nearest enemy
 
-# Enforcer
+## Enforcer
 
 ### Shotgunner
 * Close by aced now only increases magazine sizes by 5 shells
@@ -50,7 +50,7 @@
   * Aced: Works up to 30 seconds
   * Fixed the bug where finishing an ammo bag gave you bulletstorm as if you depleted the entire bag
 
-# Technician
+## Technician
 
 ### Engineer
 _**The entire tree was reworked, this will document every skill from t1**_
@@ -97,7 +97,7 @@ _**Drill autorestarting will now proc every time the drill breaks instead of whe
   * Basic: Heavy weapons no longer have a movement speed penalty
   * Aced: 60% of the headshot bonus is applied to body shots now
 
-# Ghost
+## Ghost
 
 ### Shinobi
 -**The entire tree was reworked, this will document every skill from t1**-
@@ -148,7 +148,7 @@ _**Dodging gives additional grace periods but dodge decks' base dodge is lower**
   * Aced: You gain a 6% critical hit chance for every 1 point of detection under 35 up to 60%
   * Note: Crits do NOT apply to grenade/rocket launchers
 
-# Fugitive
+## Fugitive
 
 ### Gunslinger
 * Equilibrium now increases pistol swap speed by 25%
