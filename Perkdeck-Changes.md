@@ -22,7 +22,7 @@
 * `5/9` Your chance to dodge while wearing ballistic vests is increased by 5% instead of 10%
 
 ### Burglar
-* `Unchanged` as of yet
+* `9/9` You no longer gain a 10% movement speed bonus while crouched
 
 ### Infiltrator
 * `9/9` Regenerates 30hp instead of 20%
