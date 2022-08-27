@@ -44,7 +44,7 @@
 
 ### Ex-President
 * `3/9` You no longer gain 10% more hp
-* `5/9` You now gain 10% more dodge instead of 5% but no longer gain 10% more hp
+* `5/9` You now gain 5% more dodge instead of 10% and no longer gain 10% more hp
 * `7/9` You no longer gain 20% more hp
 
 ### Maniac
