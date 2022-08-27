@@ -51,7 +51,7 @@
   * Fixed the bug where finishing an ammo bag gave you bulletstorm as if you depleted the entire bag
 
 ## Technician
-
+_**You can instantly upgrade drills**_
 ### Engineer
 _**The entire tree was reworked, this will document every skill from t1**_
 _**Silent sentries have been removed**_
