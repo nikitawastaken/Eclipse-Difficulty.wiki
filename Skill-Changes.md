@@ -54,6 +54,7 @@
 
 ### Engineer
 _**The entire tree was reworked, this will document every skill from t1**_
+_**Silent sentries have been removed**_
 * Rifleman (T1)
   * Basic: Allows you to aim down sights in bleed out
   * Aced: Removes the movement speed penalty while aiming AND increases accuracy while moving by 16 for SMGs, ARs, and Snipers
