@@ -94,3 +94,54 @@ _**Drill autorestarting will now proc every time the drill breaks instead of whe
 * Body expertise now replaced with heavy gun expert
   * Basic: Heavy weapons no longer have a movement speed penalty
   * Aced: 60% of the headshot bonus is applied to body shots now
+
+# Ghost
+
+### Shinobi
+-**The entire tree was reworked, this will document every skill from t1**-
+* Eagle Eye (T1)
+  * Basic: You deal 5% more damage against specials
+  * Aced: The range at which you can mark enemies is increased 4 times and they are marked 2 times as long
+* Quick Grab (T2)
+  * Basic: You can interact with loot bags 50% gaster
+  * Aced: You can lockpick 25% faster and can lockpick safes
+* ECM Feedback (T2)
+  * Basic: You can now use ECM Feedback
+  * Aced: Feedback now recharges every 2 minutes
+* Chameleon (T3)
+  * Basic: You are 35% less likely to be targeted
+  * Aced: Your concealment is increased by 5
+* ECM Specialist (T3)
+  * Basic: You have 2 ECMs
+  * Aced: Feedback now lasts for 30s and you gain access to insider assets
+* Blackout (T4)
+  * Basic: You can disable a single camera for 25s
+  * Aced: You can open certain doors with ECMs
+
+### Artful Dodger
+_**Dodging gives additional grace periods but dodge decks' base dodge is lower**_
+* Duck n' cover replaced with athlete
+  * Basic: Your walking speed is increased by 25% and your overall movement speed is increased by 10%
+  * Aced: Your stamina starts regenerating 25% faster and regenerates 25% faster
+* Parkour replaced with duck and cover
+  * Basic: Your speed while crouching is increased by 15%
+  * Aced: Your chance to dodge is increased by 10% while crouching
+* Inner pockets replaced with sprinter
+  * Basic: You can now sprint while strafing and sprint 20% faster
+  * Aced: Your chance to dodge is increased by 10% while ziplining
+* Sneaky Bastard:
+  * Basic: You gain 1% dodge every 2 points of detection rate under 35 up to 10%
+  * Aced: You gain a 1.5% dodge chance every 1 point of detection rate under 35% up to 15%
+
+### Silent Killer
+* Optical illusions replaced with inner pockets
+* Low blow swapped with high value target
+  * Basic: Marked enemies take 25% more damage
+  * Aced: Marked enemies take an additional 30% more damage past 10 meters (No longer allows you to mark from any distance)
+* High value target swapped with silencer expert
+  * Basic: You gain 1 concealment for each silenced weapon equipped and reduces the concealment penalty of silencers by 2
+  * Aced: You deal 15% more damage with silenced weapons and have a 50% chance to pierce armor
+* Unseen strike replaced with low blow
+  * Basic: You gain a 4% critical hit chance for every 2 points of detection under 35 up to 40%
+  * Aced: You gain a 6% critical hit chance for every 1 point of detection under 35 up to 60%
+  * Note: Crits do NOT apply to grenade/rocket launchers
