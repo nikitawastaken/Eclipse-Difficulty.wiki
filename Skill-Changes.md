@@ -10,6 +10,7 @@
 * Forced friendship aced now give extra cable ties
 * Confident aced now gives damage absorption instead of a second joker
 * Partners in crime no longer gives as large a damage reduction
+* Stockholm syndrome aced is currently not functional
 * Hostage taker
   * Basic: Heals 10hp every 5 seconds with at least 3 dominated cops/civilians
   * Aced: You only need 1 joker
@@ -162,6 +163,7 @@ _**Dodging gives additional grace periods but dodge decks' base dodge is lower**
   * Basic: You gain 50% extra bleedout health
   * Aced: You can use your primary in bleedout
 * Swan song aced now gives 9 seconds but no longer gives infinite ammo
+* Messiah aced now gives you a total of 3 charges that cannot be regenerated and allows you to trade one civilian for yourself mid-assault
 
 ### Brawler
 * Bloodthirst now only stacks up to 500%
