@@ -1,4 +1,4 @@
-### General Changes
+## General Changes
 
 * [Streamlined Hesting Changes](https://github.com/segabl/pd2-streamlined-heisting/blob/master/README.md)
 * Only 100 skillpoints
@@ -8,3 +8,4 @@
   * Increasing the assault phase timer with a hostage has been moved to control instead of anticipation
   * Control time has been decreased (can be increased with a certain skill)
 * Removed civilian trade penalties
+* Cops have a movement speed multiplier of 15%
