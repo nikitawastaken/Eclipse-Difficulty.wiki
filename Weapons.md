@@ -37,7 +37,7 @@
     * Now subtract 10 from total ammo
     * Have a damage reduction of -15
     * Have an increased spread
-    * Now have a pickup multiplier of 0.9
+    * Now have a pickup multiplier of 0.825 (is not affected by walk-in-closet)
 * Gadgets
   * `Military Laser Module:` Now gives +8 accuracy instead of stability
   * `Tactical Laser Module:` No longer has a concealment penalty
