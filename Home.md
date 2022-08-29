@@ -5,6 +5,6 @@
 * Assault tweaks
   * Longer fade timers
   * Drama scales a lot less for non-solo lobbies
-  * Hostage trading delay has been moved to control instead of anticipation
+  * Increasing the assault phase timer with a hostage has been moved to control instead of anticipation
   * Control time has been decreased (can be increased with a certain skill)
 * Removed civilian trade penalties
