@@ -5,6 +5,7 @@
       * Base control duration decreased down to a minimum of 7.5s.
       * Hostage hesitation delay was moved to control instead of anticipation (having a hostage increases control instead).
       * Added a skill that extends the hostage hesitation delay by 10s.
+      * Killing hostages doesn't extend trade delay.
     * Sustain
       * Length increased up to a max of 210 seconds and doesn't scale with player count.
     * Fade
