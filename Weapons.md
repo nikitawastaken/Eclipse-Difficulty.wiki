@@ -59,7 +59,7 @@
   * `Well Done Tank:`
     * +10 damage
     * -3 concealment
-    * 1.1 ammo pickup (less than with walk-in-closet)
+    * Ammo no longer affected by walk-in-closet
     * -450 total ammo
 * Weapon Specific
   * `I'll Take Half That Kit:` (Minigun) Gives a movement speed multiplier of 15%
