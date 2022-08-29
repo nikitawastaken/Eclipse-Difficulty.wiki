@@ -38,10 +38,11 @@
     * Have a damage reduction of -15
     * Have an increased spread
     * Now have a pickup multiplier of 0.9
-* Miscellaneous 
+* Gadgets
   * `Military Laser Module:` Now gives +8 accuracy instead of stability
   * `Tactical Laser Module:` No longer has a concealment penalty
   * `Assault Light:` No longer has a concealment penalty
+* Miscellaneous
   * `Speed Pull Magazine:` Now gives -8 stability and a 30% reload speed boost instead of 50%
   * `Shell Rack:`
     * -8 stability
