@@ -9,3 +9,4 @@
   * Control time has been decreased (can be increased with a certain skill)
 * Removed civilian trade penalties
 * Cops have a movement speed multiplier of 15%
+* Grace period of 0.05s (0.35s after armor break and 0.25s after dodging)
