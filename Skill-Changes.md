@@ -1,3 +1,5 @@
+# You have only 100 skill points instead of 120.
+
 ## Mastermind
 
 ### Medic
