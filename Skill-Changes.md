@@ -134,7 +134,7 @@ _**Dodging gives additional grace periods but dodge decks' base dodge is lower**
   * Aced: Your chance to dodge is increased by 10% while crouching
 * Inner pockets replaced with sprinter
   * Basic: You can now sprint while strafing and sprint 20% faster
-  * Aced: Your chance to dodge is increased by 10% while ziplining
+  * Aced: Your chance to dodge is increased by 10% while ziplining or sprinting
 * Sneaky Bastard:
   * Basic: You gain 1% dodge every 2 points of detection rate under 35 up to 10%
   * Aced: You gain a 1.5% dodge chance every 1 point of detection rate under 35% up to 15%
