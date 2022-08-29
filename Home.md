@@ -10,3 +10,4 @@
 * Removed civilian trade penalties
 * Cops have a movement speed multiplier of 15%
 * Grace period of 0.05s (0.35s after armor break and 0.25s after dodging)
+* Tasers and cloakers will now aggress at much further distances
