@@ -6,7 +6,7 @@
       * Hostage hesitation delay was moved to control instead of anticipation (having a hostage increases control instead).
       * Added a skill that extends the hostage hesitation delay by 10s.
     * Sustain
-      * Length increased up to a max 210 seconds and doesn't scale with player count.
+      * Length increased up to a max of 210 seconds and doesn't scale with player count.
     * Fade
       * `min_enemies` threshold change from u173 is reverted (down to 7 from 50).
       * Fade ending conditions change from u181 is reverted. They are also adjusted to not be as abusable as back then.
