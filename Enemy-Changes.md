@@ -21,7 +21,7 @@
     * Bulldozer & Cloaker spawn chances scale with difficulty value.
     * Forgotten enemy types like shotgunners are back.
     * During recon phase Hostage Rescue Teams are deployed alongside blue SWAT for support.
-    * Reinforce is turned back on.
+    * Reinforce task is turned back on.
       
       
       
