@@ -62,7 +62,6 @@
     * Ammo no longer affected by walk-in-closet
     * -450 total ammo
 * Weapon Specific
-  * `I'll Take Half That Kit:` (Minigun) Gives a movement speed multiplier of 15%
   * `Short Barrel:` (Union) Gives -4 accuracy instead of -8
   * `B-Team Stock:` (M308) Now only gives +8 concealment
   * `Tactical Grip:` (Falcon) Now gives -8 Accuracy
