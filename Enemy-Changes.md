@@ -15,9 +15,16 @@
     * Enemy spawn cap is drastically decreased and doesn't scale with the player count as much.
     * Enemy spawn rate is now capped. It also scales with the player count.
   * Enemy Types and Spawngroups:
-    * Drastically increased enemy variety:
-      * FBI / GenSec are the main assault factions with FBI being the common one and GenSec being the uncommon one.
-      * GenSec have more advanced tactics and weaponry 
+    * FBI / GenSec are the main assault factions.
+    * FBI is a more common faction than GenSec.
+    * GenSec have more advanced tactics and weaponry than FBI.
+    * Bulldozer & Cloaker spawn chances scale with difficulty value.
+    * Forgotten enemy types like shotgunners are back.
+    * During recon phase Hostage Rescue Teams are deployed alongside blue SWAT for support.
+    * Reinforce is turned back on.
+      
+      
+      
     
 
 
