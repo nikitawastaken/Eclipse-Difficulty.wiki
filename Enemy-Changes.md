@@ -1,5 +1,6 @@
 * General
   * [Streamlined Hesting AI Framework](https://github.com/segabl/pd2-streamlined-heisting/blob/master/README.md)
+  * Enemy tickrate is increased to 90.
   * Assault Phases:
     * Control
       * Base control duration is decreased down to a minimum of 7.5s.
