@@ -81,6 +81,6 @@
 * `7/9` You now need to kill 3 enemies to gain 15% dodge for 25 seconds instead of 1 enemy for 20% dodge for 30 seconds
 
 ### Leech
-* `1/9` Killing enemies no longer restores health or blocks enemies and the ampule only lasts 4 seconds, taking damage only heals teammates for 1.5% instead of 5%
+* `1/9` Killing enemies no longer restores health or blocks damage for 1 second and the ampule only lasts 4 seconds, taking damage only heals teammates for 1.5% instead of 5%
 * `5/9` The ampule duration is increased to 8 seconds instead of 10 and you only heal teammates by 3% instead of 10%
 * `9/9` Your health is divided into segments of 12.5% instead of 10% and you no longer have pseudo-messiah mechanics
