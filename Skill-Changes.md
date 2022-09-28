@@ -109,7 +109,7 @@ _**Drill autorestarting will now proc every time the drill breaks instead of whe
   * Basic: You deal 5% more damage against specials
   * Aced: The range at which you can mark enemies is increased 4 times and they are marked 2 times as long
 * Quick Grab (T2)
-  * Basic: You can interact with loot bags 50% gaster
+  * Basic: You can interact with loot bags 50% faster
   * Aced: You can lockpick 25% faster and can lockpick safes
 * ECM Feedback (T2)
   * Basic: You can now use ECM Feedback
