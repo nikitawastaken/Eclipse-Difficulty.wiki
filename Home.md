@@ -4,4 +4,4 @@ Eclipse difficulty was created as a difficulty that tries to do away with the na
 
 For in-depth changes, check out the sidebar.
 
-If you want to contribute, contact either creepysos#4414 or rockymoto377#0211 on discord.
+If you want to contribute, contact either @nikita_was_taken or @rockymoto377 on discord.
