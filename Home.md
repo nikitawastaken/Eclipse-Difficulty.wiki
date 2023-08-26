@@ -1,7 +1,1 @@
-Eclipse difficulty was created as a difficulty that tries to do away with the naïve balancing changes previously added by the people in charge of the direction of the game. It strives to provide a vastly different experience compared vanilla death sentence by providing the player with a new toolset and switching the design philosophy of the cops.
-
-# WIKI IS OUTDATED, DON'T CARE ENOUGH TO UPDATE IT RN - creepy
-
-For in-depth changes, check out the sidebar.
-
-If you want to contribute, contact either @nikita_was_taken or @rockymoto377 on discord.
+Hi, all useful info is now in readme or at the [modworkshop page of the mod](https://modworkshop.net/mod/43603).
